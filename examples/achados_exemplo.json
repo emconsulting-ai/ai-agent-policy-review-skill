@@ -1,0 +1,15 @@
+{
+  "organizacao": "Organização Exemplo (fictícia)",
+  "documento": "Minuta da Norma de Agentes de IA v0.3 (fictícia)",
+  "achados": [
+    {"id": "A2", "tema": "Liderança", "status": "Parcial", "clausula": "3.1", "recomendacao": "Nomear, por cargo, o responsável pela governança de IA e o patrocinador executivo.", "prioridade": "Alta"},
+    {"id": "A5", "tema": "Avaliação de riscos", "status": "Não atende", "clausula": "—", "recomendacao": "Incluir avaliação de risco obrigatória antes de colocar qualquer agente em produção, com modelo em anexo.", "prioridade": "Alta"},
+    {"id": "B3", "tema": "Ferramentas homologadas", "status": "Parcial", "clausula": "5.2", "recomendacao": "Mover a lista de ferramentas para um anexo versionado e remeter a ele no corpo da norma.", "prioridade": "Média"},
+    {"id": "B10", "tema": "Segurança", "status": "Parcial", "clausula": "6", "recomendacao": "Substituir as 2 páginas repetidas da PSI por remissão aos itens aplicáveis.", "prioridade": "Média"},
+    {"id": "C5", "tema": "Aprovação humana", "status": "Não atende", "clausula": "—", "recomendacao": "Exigir confirmação humana para enviar, publicar, pagar ou apagar.", "prioridade": "Alta"},
+    {"id": "C9", "tema": "Desligamento", "status": "Não atende", "clausula": "—", "recomendacao": "Definir quem pode suspender um agente e em quanto tempo.", "prioridade": "Alta"},
+    {"id": "C12", "tema": "Escolha da solução", "status": "Não atende", "clausula": "—", "recomendacao": "Incluir árvore de decisão e tabela assistente × skill × agente.", "prioridade": "Média"},
+    {"id": "B12", "tema": "Sanções", "status": "Atende", "clausula": "9", "recomendacao": "", "prioridade": ""},
+    {"id": "A9", "tema": "Terceiros", "status": "N/A", "clausula": "—", "recomendacao": "", "prioridade": ""}
+  ]
+}
